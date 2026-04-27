@@ -1,0 +1,14 @@
+# --- System Files ---
+# Stops Windows folder metadata from being uploaded
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# --- Script Logs ---
+# [span_1](start_span)This ignores your local v2.2 run logs[span_1](end_span)
+debloat_log.txt
+
+# --- Temp Files ---
+# Standard cleanup for backup files
+*.tmp
+*.bak
